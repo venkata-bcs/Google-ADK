@@ -1,0 +1,18 @@
+# Practice: Sessions, State and Data Management
+
+## Task
+Write a function that adds an item to a cart without modifying the input list.
+
+## Instructions
+1. Open [exercise_01.py](exercise_01.py).
+2. Complete the intentional TODO without changing the example input.
+3. Run `python 05-sessions-and-state/code/exercises/exercise_01.py` from the repository root.
+4. Compare with the [complete solution](solutions/exercise_01.py) and run `python 05-sessions-and-state/code/exercises/solutions/exercise_01.py`.
+5. Try an additional normal input and an edge case. Explain the result.
+
+The starter is intentionally incomplete. All exercises are offline Python practice; they reinforce the underlying concept rather than pretending to run a model.
+
+## Expected output (sample input)
+```text
+['tea', 'coffee']
+```
